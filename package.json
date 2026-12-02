@@ -1,0 +1,17 @@
+
+{
+  "name": "chartwall-data",
+  "version": "1.0.0",
+  "description": "Real and historical XAUUSD market data service",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dukascopy-node": "^1.51.1",
+    "express": "^4.21.2"
+  }
+}
